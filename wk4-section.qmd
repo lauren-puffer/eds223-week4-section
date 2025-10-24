@@ -26,7 +26,7 @@ landsat <- terra::rast(system.file("raster/landsat.tif", package = "spDataLarge"
 srtm <- terra::rast(system.file("raster/srtm.tif", package = "spDataLarge"))
 ```
 
-## Create a boxplot and a histogram 
+## Create a boxplot and a histogram
 
 Use elevation of Mt. Mongon, Peru to make a map and histogram.
 
